@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "20260227_011658_UTC",
+  "model_key": "mistral_nemo_12b",
+  "model_id": "mistralai/Mistral-Nemo-Instruct-2407",
+  "family": "Mistral",
+  "n_layers": 40,
+  "corpus_sha16": "c1d4348d723db032",
+  "n_lid_prompts": 100,
+  "n_pairs": 24,
+  "sweep_layer_min": 14,
+  "sweep_layer_max": 30,
+  "first50_lock_layer": 19,
+  "first65_lock_layer": 22,
+  "peak_flip_layer": 30,
+  "peak_flip_rate": 0.8571428571428571,
+  "v3_anchor_layer": 16,
+  "v3_anchor_depth": 0.1948488044738763,
+  "v3_anchor_source": "v3_late_below_median_rightmost",
+  "v3_anchor_diag": {
+    "late_prelock_n": 2,
+    "below_median_n": 1,
+    "median_lid": 16.39628247499466
+  },
+  "eq1_pred": 25,
+  "eq2_pred": 26,
+  "eq3_plus1_pred": 17,
+  "eq3_plus2_pred": 18,
+  "err_eq1_vs50": 6,
+  "err_eq2_vs50": 7,
+  "gap_anchor_to50": 3,
+  "gap_anchor_to65": 6,
+  "artifacts": {
+    "lid_csv": "/content/v3_scaling_outputs/v3_lid_mistralai_Mistral-Nemo-Instruct-2407_20260227_011658_UTC.csv",
+    "mins_csv": "/content/v3_scaling_outputs/v3_mins_mistralai_Mistral-Nemo-Instruct-2407_20260227_011658_UTC.csv",
+    "swap_csv": "/content/v3_scaling_outputs/v3_swap_mistralai_Mistral-Nemo-Instruct-2407_20260227_011658_UTC.csv",
+    "curve_csv": "/content/v3_scaling_outputs/v3_curve_mistralai_Mistral-Nemo-Instruct-2407_20260227_011658_UTC.csv",
+    "plot_png": "/content/v3_scaling_outputs/v3_lid_plot_mistralai_Mistral-Nemo-Instruct-2407_20260227_011658_UTC.png"
+  }
+}

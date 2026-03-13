@@ -1,0 +1,2 @@
+model_key,n_layers,n_valid_pairs,n_degenerate_pairs,n_seeds,n_seed_thresholds,ab_threshold_idx0,ab_threshold_layer,ab_threshold_pct,peak_layer_idx0,peak_layer,peak_layer_pct,threshold_consensus_method
+qwen2_1_5b,28,22,2,3,3,20,21,0.75,26,27,0.9642857142857143,median_over_seeds

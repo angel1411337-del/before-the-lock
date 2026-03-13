@@ -1,0 +1,58 @@
+timestamp_utc: 20260220_071851
+models_run: gpt2_gemma2_2b_qwen2_1_5b_phi2_deepseek_coder_1_3b
+roots_scanned:
+  - /content/paper4_results
+  - /content
+files_copied: 48
+files_skipped: 0
+
+files:
+  - ab_swap_deepseek_coder_1_3b_layer_summary.csv
+  - ab_swap_deepseek_coder_1_3b_raw.csv
+  - ab_swap_deepseek_coder_1_3b_seed_thresholds.csv
+  - ab_swap_deepseek_coder_1_3b_summary.csv
+  - ab_swap_gemma2_2b_layer_summary.csv
+  - ab_swap_gemma2_2b_raw.csv
+  - ab_swap_gemma2_2b_seed_thresholds.csv
+  - ab_swap_gemma2_2b_summary.csv
+  - ab_swap_gpt2_layer_summary.csv
+  - ab_swap_gpt2_raw.csv
+  - ab_swap_gpt2_seed_thresholds.csv
+  - ab_swap_gpt2_summary.csv
+  - ab_swap_phi2_layer_summary.csv
+  - ab_swap_phi2_raw.csv
+  - ab_swap_phi2_seed_thresholds.csv
+  - ab_swap_phi2_summary.csv
+  - ab_swap_qwen2_1_5b_layer_summary.csv
+  - ab_swap_qwen2_1_5b_raw.csv
+  - ab_swap_qwen2_1_5b_seed_thresholds.csv
+  - ab_swap_qwen2_1_5b_summary.csv
+  - bundle_manifest.txt
+  - causal_ab_all_models_failures.json
+  - causal_ab_all_models_summary.json
+  - cross_model_summary.csv
+  - deepseek_coder_1_3b_causal_ab_agg.csv
+  - deepseek_coder_1_3b_causal_ab_raw.csv
+  - deepseek_coder_1_3b_causal_ab_summary.json
+  - deepseek_coder_1_3b_lid_profile.csv
+  - deepseek_coder_1_3b_lid_profile.png
+  - gemma2_2b_causal_ab_agg.csv
+  - gemma2_2b_causal_ab_raw.csv
+  - gemma2_2b_causal_ab_summary.json
+  - gemma2_2b_lid_profile.csv
+  - gemma2_2b_lid_profile.png
+  - gpt2_causal_ab_agg.csv
+  - gpt2_causal_ab_raw.csv
+  - gpt2_causal_ab_summary.json
+  - gpt2_lid_profile.csv
+  - gpt2_lid_profile.png
+  - phi2_causal_ab_agg.csv
+  - phi2_causal_ab_raw.csv
+  - phi2_causal_ab_summary.json
+  - phi2_lid_profile.csv
+  - phi2_lid_profile.png
+  - qwen2_1_5b_causal_ab_agg.csv
+  - qwen2_1_5b_causal_ab_raw.csv
+  - qwen2_1_5b_causal_ab_summary.json
+  - qwen2_1_5b_lid_profile.csv
+  - qwen2_1_5b_lid_profile.png

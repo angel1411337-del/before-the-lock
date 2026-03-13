@@ -1,0 +1,4 @@
+model_key,seed,threshold_idx0,threshold_layer,threshold_pct,peak_idx0,peak_layer,peak_pct
+gpt2,11,5,6,0.5,10,11,0.9166666666666666
+gpt2,42,5,6,0.5,10,11,0.9166666666666666
+gpt2,123,5,6,0.5,10,11,0.9166666666666666

@@ -1,0 +1,41 @@
+[
+  {
+    "timestamp_utc": "20260227_032039_UTC",
+    "model_key": "qwen72b_awq",
+    "model_id": "Qwen/Qwen2.5-72B-Instruct-AWQ",
+    "family": "Qwen",
+    "n_layers": 80,
+    "corpus_sha16": "c1d4348d723db032",
+    "n_lid_prompts": 100,
+    "n_pairs": 24,
+    "sweep_layer_min": 44,
+    "sweep_layer_max": 68,
+    "first50_lock_layer": 62,
+    "first65_lock_layer": 66,
+    "peak_flip_layer": 68,
+    "peak_flip_rate": 0.8235294117647058,
+    "v3_anchor_layer": 59,
+    "v3_anchor_depth": 0.24176003456115858,
+    "v3_anchor_source": "v3_late_below_median_rightmost",
+    "v3_anchor_diag": {
+      "late_prelock_n": 8,
+      "below_median_n": 4,
+      "median_lid": 17.18313756465912
+    },
+    "eq1_pred": 48,
+    "eq2_pred": 53,
+    "eq3_plus1_pred": 60,
+    "eq3_plus2_pred": 61,
+    "err_eq1_vs50": -14,
+    "err_eq2_vs50": -9,
+    "gap_anchor_to50": 3,
+    "gap_anchor_to65": 7,
+    "artifacts": {
+      "lid_csv": "/content/v3_scaling_outputs/v3_lid_Qwen_Qwen2_5-72B-Instruct-AWQ_20260227_032039_UTC.csv",
+      "mins_csv": "/content/v3_scaling_outputs/v3_mins_Qwen_Qwen2_5-72B-Instruct-AWQ_20260227_032039_UTC.csv",
+      "swap_csv": "/content/v3_scaling_outputs/v3_swap_Qwen_Qwen2_5-72B-Instruct-AWQ_20260227_032039_UTC.csv",
+      "curve_csv": "/content/v3_scaling_outputs/v3_curve_Qwen_Qwen2_5-72B-Instruct-AWQ_20260227_032039_UTC.csv",
+      "plot_png": "/content/v3_scaling_outputs/v3_lid_plot_Qwen_Qwen2_5-72B-Instruct-AWQ_20260227_032039_UTC.png"
+    }
+  }
+]

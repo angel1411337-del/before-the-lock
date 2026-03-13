@@ -1,0 +1,18 @@
+{
+  "model_key": "gpt2",
+  "model_id": "gpt2",
+  "n_layers": 12,
+  "seed": 42,
+  "n_valid_pairs": 13,
+  "n_degenerate_pairs": 11,
+  "total_time_sec": 5.197274208068848,
+  "threshold": {
+    "layer_idx0": 5,
+    "layer_label": 6,
+    "depth_pct": 0.5,
+    "acceleration_ratio": null,
+    "delta_margin_mean": 1.5769230769230769
+  },
+  "peak_flip_rate": 0.8461538461538461,
+  "peak_flip_layer_label": 11
+}

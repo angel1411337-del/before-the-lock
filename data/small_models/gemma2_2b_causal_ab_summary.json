@@ -1,0 +1,18 @@
+{
+  "model_key": "gemma2_2b",
+  "model_id": "google/gemma-2-2b",
+  "n_layers": 26,
+  "seed": 42,
+  "n_valid_pairs": 21,
+  "n_degenerate_pairs": 3,
+  "total_time_sec": 44.03201770782471,
+  "threshold": {
+    "layer_idx0": 16,
+    "layer_label": 17,
+    "depth_pct": 0.6538461538461539,
+    "acceleration_ratio": 1.634990631121801,
+    "delta_margin_mean": 5.479166666666667
+  },
+  "peak_flip_rate": 1.0,
+  "peak_flip_layer_label": 23
+}

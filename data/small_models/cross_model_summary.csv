@@ -1,0 +1,6 @@
+model,n_layers,commit_layer,lid_min_layer,lid_gap,lid_min_prominent
+gpt2,,,7,1,True
+gemma2_2b,,,6,0,False
+qwen2_1_5b,,,8,2,False
+phi2,32.0,,15,1,False
+deepseek_coder_1_3b,24.0,,13,1,False

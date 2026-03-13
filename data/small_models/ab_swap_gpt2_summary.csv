@@ -1,0 +1,2 @@
+model_key,n_layers,n_valid_pairs,n_degenerate_pairs,n_seeds,n_seed_thresholds,ab_threshold_idx0,ab_threshold_layer,ab_threshold_pct,peak_layer_idx0,peak_layer,peak_layer_pct,threshold_consensus_method
+gpt2,12,15,9,3,3,5,6,0.5,10,11,0.9166666666666666,median_over_seeds

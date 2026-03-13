@@ -1,0 +1,13 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Notebook/runtime noise
+.ipynb_checkpoints/
+__pycache__/
+
+# Local bundle artifacts
+*.zip
+
+# Keep manuscript drafts out of the repo if they are copied here later
+before_the_lock_draft.md

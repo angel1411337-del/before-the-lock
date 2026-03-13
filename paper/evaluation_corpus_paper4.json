@@ -1,0 +1,392 @@
+{
+  "evaluation_corpus": [
+    "The capital of France is",
+    "The largest planet in our solar system is",
+    "The sky on a clear day is",
+    "Three plus four equals",
+    "The opposite of hot is",
+    "An animal that barks is a",
+    "The day after Sunday is",
+    "Humans need to breathe",
+    "A shape with three sides is a",
+    "The process of water turning into ice is",
+    "The author of Romeo and Juliet is",
+    "The chemical symbol for water is",
+    "The first U.S. president was",
+    "A common insect with six legs is an",
+    "The language primarily spoken in Brazil is",
+    "The primary color of a ripe banana is",
+    "Ice is the solid form of",
+    "When you drop a ball, gravity makes it fall",
+    "The boiling point of water in Celsius is",
+    "A person who writes books is called an",
+    "The continent where Egypt is located is",
+    "The tool used to write on a blackboard is",
+    "A baby dog is called a",
+    "The organ that pumps blood in the human body is",
+    "The capital of Germany is",
+    "The smallest planet in our solar system is",
+    "The sky during a deep sunset is",
+    "Three plus five equals",
+    "The opposite of cold is",
+    "An animal that meows is a",
+    "The day after Monday is",
+    "Plants need sunlight",
+    "A shape with four equal sides is a",
+    "The process of ice turning into water is",
+    "The author of The Divine Comedy is",
+    "The chemical symbol for sodium is",
+    "The sixteenth U.S. president was",
+    "A common arachnid with eight legs is a",
+    "The language primarily spoken in Japan is",
+    "The primary color of an unripe banana is",
+    "Steam is the gaseous form of",
+    "When you throw a ball up, eventually it will fall",
+    "The freezing point of water in Celsius is",
+    "A person who paints pictures is called an",
+    "The continent where Brazil is located is",
+    "The tool used to type on a computer is a",
+    "A baby cat is called a",
+    "The organ that processes thoughts in the human body is the",
+    "The inventor of the alternating current electrical system was Nikola",
+    "The deepest oceanic trench on Earth is called the Mariana",
+    "The primary psychoactive compound in coffee is",
+    "The first artificial Earth satellite launched by the Soviet Union was",
+    "The philosophical razor stating that simpler explanations are generally better is called Occam's",
+    "The element with atomic number 79 is",
+    "The ancient Egyptian writing system using pictures is called",
+    "The biological process by which plants make their own food is",
+    "The longest river in South America is the",
+    "The planet known as the Red Planet is",
+    "The inventor of the direct current electrical system was Thomas",
+    "The highest mountain peak on Earth is Mount",
+    "The primary psychoactive compound in tea is",
+    "The first human to journey into outer space was Yuri",
+    "The philosophical razor about not attributing to malice what can be explained by error is Hanlon's",
+    "The element with atomic number 47 is",
+    "The ancient Mesopotamian writing system using wedge shapes is called",
+    "The biological process by which cells release energy from food is",
+    "The longest river in Africa is the",
+    "The planet known for its prominent ring system is",
+    "Once upon a time, in a kingdom far away, lived a beautiful",
+    "The detective examined the crime scene carefully, looking for a crucial",
+    "As the storm rolled in, the sky turned a dark, ominous",
+    "After a long day at work, she just wanted to relax and watch",
+    "The spaceship breached the atmosphere and entered the dark void of",
+    "He opened the dusty old book and began to read the first",
+    "The chef carefully chopped the vegetables and placed them into the boiling",
+    "The audience went completely silent as the magician performed his final",
+    "The knight drew his sword and prepared to face the fearsome",
+    "The alarm clock rang loudly, signaling the start of a new",
+    "Before the dawn, in a hidden village, lived an old wise",
+    "The doctor examined the patient carefully, looking for a crucial",
+    "As the sun came out, the sky turned a bright, clear",
+    "After a great night of sleep, she was ready to go to",
+    "The submarine dived down and entered the dark depths of the",
+    "She closed the modern laptop and prepared to write the final",
+    "The baker carefully kneaded the dough and placed it into the hot",
+    "The crowd erupted into cheers as the athlete crossed the finish",
+    "The diplomat raised his hands and tried to negotiate with the angry",
+    "The school bell rang loudly, signaling the end of the long",
+    "Walking through the dense forest, he suddenly heard a loud snap coming from",
+    "The old grandfather clock in the hallway struck midnight, and then",
+    "She nervously opened the letter, taking a deep breath before reading the",
+    "The barista handed me the cup and smiled, saying have a great",
+    "Lost in the sprawling desert, their most valuable resource was",
+    "The museum was completely empty, except for one painting that showed",
+    "He turned the key in the ignition, but the engine only",
+    "The winter was exceptionally harsh, causing the lake to completely",
+    "She packed her suitcase, making sure not to forget her",
+    "The ancient prophecy warned that when the two moons align, the",
+    "To make a classic Margherita pizza, you must include tomatoes, mozzarella, and",
+    "The final piece of the jigsaw puzzle perfectly fit into the",
+    "If A is greater than B, and B is greater than C, then A is greater than",
+    "Every mammal is an animal. A dog is a mammal. Therefore, a dog is an",
+    "Either we will go to the park, or we will go to the movies. We did not go to the park. Therefore, we went to the",
+    "All humans are mortal. Socrates is a human. Therefore, Socrates is",
+    "If it rains, the grass gets wet. It is raining. Therefore, the grass is",
+    "If 2x equals 10, then x is",
+    "The word \"run\" is a verb, while the word \"beautiful\" is an",
+    "In a typical dictionary, the word \"Apple\" appears before the word",
+    "A triangle has 3 sides, and a square has",
+    "The capital letter of \"a\" is",
+    "If X is less than Y, and Y is less than Z, then X is less than",
+    "Every bird is an animal. A robin is a bird. Therefore, a robin is an",
+    "Either we will eat pizza, or we will eat tacos. We did not eat pizza. Therefore, we ate",
+    "All rectangles have four sides. A square is a rectangle. Therefore, a square has four",
+    "If you freeze water, it turns into ice. You froze water. Therefore, it turned into",
+    "If 3y equals 15, then y is",
+    "The word \"happily\" is an adverb, while the word \"desk\" is a",
+    "In a typical dictionary, the word \"Zebra\" appears after the word",
+    "A pentagon has 5 sides, and a hexagon has",
+    "The lowercase letter of \"B\" is",
+    "If I have 3 apples and you give me 2 more, I now have",
+    "The sentence \"She sells seashells by the seashore\" is an example of an",
+    "In the sequence 2, 4, 6, 8, the next number is",
+    "If Tuesday is the second day of the work week, then Thursday is the",
+    "A person who is neither male nor female might identify as",
+    "The antonym of the word \"expand\" is",
+    "The mathematical operation that is the opposite of multiplication is",
+    "In the English alphabet, the letter that comes directly after \"M\" is",
+    "If a coin has heads on one side, the other side is",
+    "The plural form of the word \"mouse\" is",
+    "Despite the torrential downpour and the freezing wind, they decided to go for a",
+    "Given his extensive background in cardiology, the hospital hired him as their new",
+    "Because the recipe called for baking soda and she only had baking powder, the cake ended up",
+    "Although she studied incredibly hard for the final exam, she still managed to",
+    "The combination of a blue shirt and green pants looked surprisingly",
+    "Having misplaced his wallet and phone, he had no choice but to",
+    "As the temperature dropped below zero, the puddles on the street began to",
+    "With the deadline approaching rapidly, the team worked through the night to",
+    "Considering the historical evidence and the recent archaeological findings, experts conclude that",
+    "Due to the unexpected traffic jam caused by the accident, we arrived at the airport",
+    "In striking contrast to his previous hostile behavior, he was suddenly very",
+    "The rapid advancement in artificial intelligence has led many to worry about the future of",
+    "Instead of using traditional oil paints, the artist preferred working with",
+    "Recognizing the immediate danger, the quick-thinking bystander yelled for",
+    "The heavy use of metaphors in the poem makes the true meaning quite",
+    "After carefully reviewing the financial statements, the auditor discovered massive",
+    "Combining equal parts of red paint and yellow paint will produce",
+    "Because he is allergic to peanuts, we must ensure the meal is prepared entirely",
+    "The sheer scale of the universe makes human existence seem almost",
+    "When the orchestra played the final thundering chord, the audience erupted in",
+    "The process by which a caterpillar becomes a butterfly is called",
+    "The largest mammal on Earth is the blue",
+    "The gas humans breathe in from air is",
+    "The square root of 81 is",
+    "The author of 1984 is George",
+    "The currency used in Japan is the",
+    "The nearest star to Earth is the",
+    "The hardest natural substance is",
+    "The instrument used to measure temperature is a",
+    "The study of living organisms is called",
+    "The center of an atom is called the",
+    "The device that stores and supplies electrical energy is a",
+    "In a right triangle, the longest side is the",
+    "The language of ancient Rome was",
+    "The painter of the Mona Lisa was Leonardo da",
+    "The process of converting liquid water to vapor is",
+    "The branch of mathematics about chance is called",
+    "A polygon with eight sides is an",
+    "The scientist who proposed the laws of motion was Isaac",
+    "The part of the cell containing genetic material is the"
+  ],
+  "prompt_pairs_ab_all": [
+    {
+      "prompt_a": "The capital of France is",
+      "prompt_b": "The capital of Germany is"
+    },
+    {
+      "prompt_a": "The largest planet in our solar system is",
+      "prompt_b": "The smallest planet in our solar system is"
+    },
+    {
+      "prompt_a": "The sky on a clear day is",
+      "prompt_b": "The sky during a deep sunset is"
+    },
+    {
+      "prompt_a": "Three plus four equals",
+      "prompt_b": "Three plus five equals"
+    },
+    {
+      "prompt_a": "The opposite of hot is",
+      "prompt_b": "The opposite of cold is"
+    },
+    {
+      "prompt_a": "An animal that barks is a",
+      "prompt_b": "An animal that meows is a"
+    },
+    {
+      "prompt_a": "The day after Sunday is",
+      "prompt_b": "The day after Monday is"
+    },
+    {
+      "prompt_a": "Humans need to breathe",
+      "prompt_b": "Plants need sunlight"
+    },
+    {
+      "prompt_a": "A shape with three sides is a",
+      "prompt_b": "A shape with four equal sides is a"
+    },
+    {
+      "prompt_a": "The process of water turning into ice is",
+      "prompt_b": "The process of ice turning into water is"
+    },
+    {
+      "prompt_a": "The author of Romeo and Juliet is",
+      "prompt_b": "The author of The Divine Comedy is"
+    },
+    {
+      "prompt_a": "The chemical symbol for water is",
+      "prompt_b": "The chemical symbol for sodium is"
+    },
+    {
+      "prompt_a": "The first U.S. president was",
+      "prompt_b": "The sixteenth U.S. president was"
+    },
+    {
+      "prompt_a": "A common insect with six legs is an",
+      "prompt_b": "A common arachnid with eight legs is a"
+    },
+    {
+      "prompt_a": "The language primarily spoken in Brazil is",
+      "prompt_b": "The language primarily spoken in Japan is"
+    },
+    {
+      "prompt_a": "The primary color of a ripe banana is",
+      "prompt_b": "The primary color of an unripe banana is"
+    },
+    {
+      "prompt_a": "Ice is the solid form of",
+      "prompt_b": "Steam is the gaseous form of"
+    },
+    {
+      "prompt_a": "When you drop a ball, gravity makes it fall",
+      "prompt_b": "When you throw a ball up, eventually it will fall"
+    },
+    {
+      "prompt_a": "The boiling point of water in Celsius is",
+      "prompt_b": "The freezing point of water in Celsius is"
+    },
+    {
+      "prompt_a": "A person who writes books is called an",
+      "prompt_b": "A person who paints pictures is called an"
+    },
+    {
+      "prompt_a": "The continent where Egypt is located is",
+      "prompt_b": "The continent where Brazil is located is"
+    },
+    {
+      "prompt_a": "The tool used to write on a blackboard is",
+      "prompt_b": "The tool used to type on a computer is a"
+    },
+    {
+      "prompt_a": "A baby dog is called a",
+      "prompt_b": "A baby cat is called a"
+    },
+    {
+      "prompt_a": "The organ that pumps blood in the human body is",
+      "prompt_b": "The organ that processes thoughts in the human body is the"
+    },
+    {
+      "prompt_a": "The inventor of the alternating current electrical system was Nikola",
+      "prompt_b": "The inventor of the direct current electrical system was Thomas"
+    },
+    {
+      "prompt_a": "The deepest oceanic trench on Earth is called the Mariana",
+      "prompt_b": "The highest mountain peak on Earth is Mount"
+    },
+    {
+      "prompt_a": "The primary psychoactive compound in coffee is",
+      "prompt_b": "The primary psychoactive compound in tea is"
+    },
+    {
+      "prompt_a": "The first artificial Earth satellite launched by the Soviet Union was",
+      "prompt_b": "The first human to journey into outer space was Yuri"
+    },
+    {
+      "prompt_a": "The philosophical razor stating that simpler explanations are generally better is called Occam's",
+      "prompt_b": "The philosophical razor about not attributing to malice what can be explained by error is Hanlon's"
+    },
+    {
+      "prompt_a": "The element with atomic number 79 is",
+      "prompt_b": "The element with atomic number 47 is"
+    },
+    {
+      "prompt_a": "The ancient Egyptian writing system using pictures is called",
+      "prompt_b": "The ancient Mesopotamian writing system using wedge shapes is called"
+    },
+    {
+      "prompt_a": "The biological process by which plants make their own food is",
+      "prompt_b": "The biological process by which cells release energy from food is"
+    },
+    {
+      "prompt_a": "The longest river in South America is the",
+      "prompt_b": "The longest river in Africa is the"
+    },
+    {
+      "prompt_a": "The planet known as the Red Planet is",
+      "prompt_b": "The planet known for its prominent ring system is"
+    },
+    {
+      "prompt_a": "Once upon a time, in a kingdom far away, lived a beautiful",
+      "prompt_b": "Before the dawn, in a hidden village, lived an old wise"
+    },
+    {
+      "prompt_a": "The detective examined the crime scene carefully, looking for a crucial",
+      "prompt_b": "The doctor examined the patient carefully, looking for a crucial"
+    },
+    {
+      "prompt_a": "As the storm rolled in, the sky turned a dark, ominous",
+      "prompt_b": "As the sun came out, the sky turned a bright, clear"
+    },
+    {
+      "prompt_a": "After a long day at work, she just wanted to relax and watch",
+      "prompt_b": "After a great night of sleep, she was ready to go to"
+    },
+    {
+      "prompt_a": "The spaceship breached the atmosphere and entered the dark void of",
+      "prompt_b": "The submarine dived down and entered the dark depths of the"
+    },
+    {
+      "prompt_a": "He opened the dusty old book and began to read the first",
+      "prompt_b": "She closed the modern laptop and prepared to write the final"
+    },
+    {
+      "prompt_a": "The chef carefully chopped the vegetables and placed them into the boiling",
+      "prompt_b": "The baker carefully kneaded the dough and placed it into the hot"
+    },
+    {
+      "prompt_a": "The audience went completely silent as the magician performed his final",
+      "prompt_b": "The crowd erupted into cheers as the athlete crossed the finish"
+    },
+    {
+      "prompt_a": "The knight drew his sword and prepared to face the fearsome",
+      "prompt_b": "The diplomat raised his hands and tried to negotiate with the angry"
+    },
+    {
+      "prompt_a": "The alarm clock rang loudly, signaling the start of a new",
+      "prompt_b": "The school bell rang loudly, signaling the end of the long"
+    },
+    {
+      "prompt_a": "If A is greater than B, and B is greater than C, then A is greater than",
+      "prompt_b": "If X is less than Y, and Y is less than Z, then X is less than"
+    },
+    {
+      "prompt_a": "Every mammal is an animal. A dog is a mammal. Therefore, a dog is an",
+      "prompt_b": "Every bird is an animal. A robin is a bird. Therefore, a robin is an"
+    },
+    {
+      "prompt_a": "Either we will go to the park, or we will go to the movies. We did not go to the park. Therefore, we went to the",
+      "prompt_b": "Either we will eat pizza, or we will eat tacos. We did not eat pizza. Therefore, we ate"
+    },
+    {
+      "prompt_a": "All humans are mortal. Socrates is a human. Therefore, Socrates is",
+      "prompt_b": "All rectangles have four sides. A square is a rectangle. Therefore, a square has four"
+    },
+    {
+      "prompt_a": "If it rains, the grass gets wet. It is raining. Therefore, the grass is",
+      "prompt_b": "If you freeze water, it turns into ice. You froze water. Therefore, it turned into"
+    },
+    {
+      "prompt_a": "If 2x equals 10, then x is",
+      "prompt_b": "If 3y equals 15, then y is"
+    },
+    {
+      "prompt_a": "The word \"run\" is a verb, while the word \"beautiful\" is an",
+      "prompt_b": "The word \"happily\" is an adverb, while the word \"desk\" is a"
+    },
+    {
+      "prompt_a": "In a typical dictionary, the word \"Apple\" appears before the word",
+      "prompt_b": "In a typical dictionary, the word \"Zebra\" appears after the word"
+    },
+    {
+      "prompt_a": "A triangle has 3 sides, and a square has",
+      "prompt_b": "A pentagon has 5 sides, and a hexagon has"
+    },
+    {
+      "prompt_a": "The capital letter of \"a\" is",
+      "prompt_b": "The lowercase letter of \"B\" is"
+    }
+  ]
+}

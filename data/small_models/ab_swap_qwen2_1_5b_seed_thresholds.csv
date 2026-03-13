@@ -1,0 +1,4 @@
+model_key,seed,threshold_idx0,threshold_layer,threshold_pct,peak_idx0,peak_layer,peak_pct
+qwen2_1_5b,11,20,21,0.75,26,27,0.9642857142857143
+qwen2_1_5b,42,20,21,0.75,26,27,0.9642857142857143
+qwen2_1_5b,123,20,21,0.75,26,27,0.9642857142857143

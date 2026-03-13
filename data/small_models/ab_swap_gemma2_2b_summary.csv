@@ -1,0 +1,2 @@
+model_key,n_layers,n_valid_pairs,n_degenerate_pairs,n_seeds,n_seed_thresholds,ab_threshold_idx0,ab_threshold_layer,ab_threshold_pct,peak_layer_idx0,peak_layer,peak_layer_pct,threshold_consensus_method
+gemma2_2b,26,21,3,3,3,16,17,0.6538461538461539,24,25,0.9615384615384616,median_over_seeds

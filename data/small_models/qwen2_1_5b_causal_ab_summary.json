@@ -1,0 +1,18 @@
+{
+  "model_key": "qwen2_1_5b",
+  "model_id": "Qwen/Qwen2.5-1.5B",
+  "n_layers": 28,
+  "seed": 42,
+  "n_valid_pairs": 22,
+  "n_degenerate_pairs": 2,
+  "total_time_sec": 40.64420175552368,
+  "threshold": {
+    "layer_idx0": 20,
+    "layer_label": 21,
+    "depth_pct": 0.75,
+    "acceleration_ratio": 1.8494861447900535,
+    "delta_margin_mean": 4.607954545454546
+  },
+  "peak_flip_rate": 0.9545454545454546,
+  "peak_flip_layer_label": 26
+}

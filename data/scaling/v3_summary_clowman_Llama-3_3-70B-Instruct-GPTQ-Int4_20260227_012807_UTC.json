@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "20260227_012807_UTC",
+  "model_key": "llama70b",
+  "model_id": "clowman/Llama-3.3-70B-Instruct-GPTQ-Int4",
+  "family": "Llama",
+  "n_layers": 80,
+  "corpus_sha16": "c1d4348d723db032",
+  "n_lid_prompts": 100,
+  "n_pairs": 24,
+  "sweep_layer_min": 28,
+  "sweep_layer_max": 56,
+  "first50_lock_layer": 37,
+  "first65_lock_layer": 39,
+  "peak_flip_layer": 55,
+  "peak_flip_rate": 0.9047619047619048,
+  "v3_anchor_layer": 33,
+  "v3_anchor_depth": 0.6564099502563465,
+  "v3_anchor_source": "v3_late_below_median_rightmost",
+  "v3_anchor_diag": {
+    "late_prelock_n": 4,
+    "below_median_n": 2,
+    "median_lid": 21.550173387527465
+  },
+  "eq1_pred": 48,
+  "eq2_pred": 53,
+  "eq3_plus1_pred": 34,
+  "eq3_plus2_pred": 35,
+  "err_eq1_vs50": 11,
+  "err_eq2_vs50": 16,
+  "gap_anchor_to50": 4,
+  "gap_anchor_to65": 6,
+  "artifacts": {
+    "lid_csv": "/content/v3_scaling_outputs/v3_lid_clowman_Llama-3_3-70B-Instruct-GPTQ-Int4_20260227_012807_UTC.csv",
+    "mins_csv": "/content/v3_scaling_outputs/v3_mins_clowman_Llama-3_3-70B-Instruct-GPTQ-Int4_20260227_012807_UTC.csv",
+    "swap_csv": "/content/v3_scaling_outputs/v3_swap_clowman_Llama-3_3-70B-Instruct-GPTQ-Int4_20260227_012807_UTC.csv",
+    "curve_csv": "/content/v3_scaling_outputs/v3_curve_clowman_Llama-3_3-70B-Instruct-GPTQ-Int4_20260227_012807_UTC.csv",
+    "plot_png": "/content/v3_scaling_outputs/v3_lid_plot_clowman_Llama-3_3-70B-Instruct-GPTQ-Int4_20260227_012807_UTC.png"
+  }
+}
